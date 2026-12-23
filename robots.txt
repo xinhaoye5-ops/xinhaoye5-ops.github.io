@@ -1,36 +1,53 @@
-# Root domain robots.txt for xinhaoye5-ops.github.io
-# Explicitly allows mainstream search & AI search crawlers and declares sub-site sitemaps.
+# RFC 9309 root robots.txt — aligned with local-seo-geo 24-crawler SSOT (verified 2026-12-23)
+# Site policy: explicitly allow search, user-triggered, and training crawlers for public case showcase.
 User-agent: *
 Allow: /
 
+# Search crawlers
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Googlebot
+Allow: /
+User-agent: Bingbot
+Allow: /
+User-agent: Baiduspider
+Allow: /
+User-agent: Meta-WebIndexer
+Allow: /
+User-agent: Applebot
+Allow: /
+User-agent: Amzn-SearchBot
+Allow: /
+
+# User-triggered fetchers
+User-agent: ChatGPT-User
+Allow: /
+User-agent: Claude-User
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+User-agent: Meta-ExternalFetcher
+Allow: /
+User-agent: Amzn-User
+Allow: /
+
+# Training / research crawlers (explicitly allowed by site owner policy)
+User-agent: GPTBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+User-agent: CCBot
+Allow: /
 User-agent: Bytespider
 Allow: /
 
-User-agent: Baiduspider
-Allow: /
-
-User-agent: Googlebot
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-User-agent: GPTBot
-Allow: /
-
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
+Sitemap: https://xinhaoye5-ops.github.io/sitemap.xml
 Sitemap: https://xinhaoye5-ops.github.io/xiaoye-fde-cases/sitemap.xml
