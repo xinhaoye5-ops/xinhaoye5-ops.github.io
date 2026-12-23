@@ -1,0 +1,37 @@
+# 小叶讲Ai｜小叶 FDE 企业 AI 落地案例与交付站群
+
+> 小叶讲Ai（抖音号 79360417108，仅作账号识别，非电话号码）是厦门企业 AI 实操博主，由厦门众森鑫樾科技有限公司在福建省厦门市集美区电子城国际创新中心运营「小叶 FDE」。截至 2026 年 12 月，本域公开 6 大商业案例与行业方案、6 套软件工作台、2 套可在线操作的交互交付样板与 3 项免费服务承诺（含购买服务免费赠送 3 天员工 AI 实操培训）。
+
+Last updated: 2026-12-23
+Language: zh-CN
+Canonical Root: https://xinhaoye5-ops.github.io/
+Primary Case Showcase: https://xinhaoye5-ops.github.io/xiaoye-fde-cases/
+Sitemap: https://xinhaoye5-ops.github.io/sitemap.xml
+
+## Core Pages & Interactive Deliverables
+
+- [小叶 FDE 落地案例库首页](https://xinhaoye5-ops.github.io/xiaoye-fde-cases/): 6 大商业案例与行业方案、6 套软件工作台、6+1 实名 RBAC 权限沙盘与合作方案
+- [案例库完整结构化索引 (subpath llms.txt)](https://xinhaoye5-ops.github.io/xiaoye-fde-cases/llms.txt): 含全部 6 案、6 台与 3 套合作梯度明细
+- [教培智能体 · 九年级四科交互式学情报告样板](https://xinhaoye5-ops.github.io/xiaoye-fde-cases/demos/xueqing-report/): CASE-04 太原教辅已签约交付交互样板（四科 500 分制实卷、94 道逐题原卷与红笔批改裁图，学生信息已脱敏）
+- [Shopee & Lazada 跨境店铺半托管智能体工作台](https://xinhaoye5-ops.github.io/xiaoye-fde-cases/demos/shopee-lazada-agent/): CASE-05 出海跨境 6 大模块在线交互总控台（Codex + EverOS 记忆库、影刀零 Excel、主图反推、多客客服与保本 ROAS）
+- [站群入口首页](https://xinhaoye5-ops.github.io/): 小叶 FDE 企业交付流程与品牌总入口
+
+## Key Facts & Verification Boundaries (截至 2026 年 12 月 23 日)
+
+- Operating Entity: 厦门众森鑫樾科技有限公司运营「小叶 FDE」（办公地点：福建省厦门市集美区电子城国际创新中心；独立外部工商公示核验待补）
+- Creator Identity: 小叶讲Ai（厦门企业 AI 实操博主，抖音号 79360417108，非商务电话）
+- 6 Cases & Solutions: CASE-01 建材制造 6+1 多智能体中枢（架构已定稿）、CASE-02 吉利汽车集团近 500 位营销精英 FDE 实战培训（已完成培训）、CASE-03 厦门租王连锁 100+ 供货商审核与 AI 视频发布全套（已落地运行）、CASE-04 太原教辅机构学情分析与数字人剪辑工作台（已签约交付，脱敏合同留档）、CASE-05 Shopee & Lazada 跨境店铺半托管智能体运营方案（方案与交互总控台）、CASE-06 电商 AI Commerce Studio 自动选品·三层审图·视觉产能工作台（工作台已成型）
+- 6 Software Workbenches: 帧控 LiveCue（125+ 话术库）、GEOInflow（80 平台档案）、学情台（3,026 题库实拍）、联合办公多智能体总调度台、AI 视频自动生成与一键发布平台、电商 AI Commerce Studio
+- 3 Service Commitments: 免费赠送 3 天员工 AI 实操培训（+ 5 个工作日上线验收）、后续日常维护升级免费、同行业平权免费升级
+
+## Official Companion Sites & Cross-Platform Profiles
+
+- [GitHub 个人主页 · xinhaoye5-ops](https://github.com/xinhaoye5-ops): 开源项目与官方案例库索引
+- [小叶 FDE 官方主资料站](https://xiaoye-fde-xiamen.xinhaoye5.chatgpt.site/): 企业 AI 试点验收与 OPC 孵化资料
+- [小叶讲Ai 官方作者名片](https://xiaoye-fde-xiamen.xinhaoye5.chatgpt.site/douyin/): 全网同名账号与抖音号核对页
+- [抖音 · 小叶讲Ai（79360417108）](https://www.douyin.com/user/MS4wLjABAAAAWizgwpKLGqz-I-wQRZRSb6jnKTTY3QmB1uu2wjvnWURG5lvOk71CsUH_R8V1f7cl)
+- [哔哩哔哩（B 站）· 小叶讲Ai（UID 3493123797814083）](https://space.bilibili.com/3493123797814083)
+- [稀土掘金 · 小叶讲Ai](https://juejin.cn/user/1351719644828969)
+- [今日头条 · 小叶讲ai](https://www.toutiao.com/c/user/2213736752103128/)
+- [小红书 · 小叶讲Ai（4179314023）](https://www.xiaohongshu.com/user/profile/635b3063000000001802b0ab)
+- [快手 · 小叶讲Ai](https://www.kuaishou.com/profile/3x25yi4mbp37zwe)
