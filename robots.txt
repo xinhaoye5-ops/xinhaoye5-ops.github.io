@@ -1,7 +1,8 @@
-# RFC 9309 root robots.txt — aligned with local-seo-geo 24-crawler SSOT (verified 2026-12-23)
+# RFC 9309 root robots.txt + IETF Content-Signal — aligned with local-seo-geo 24-crawler SSOT & geo-seo-claude (2026-12-27)
 # Site policy: explicitly allow search, user-triggered, and training crawlers for public case showcase.
 User-agent: *
 Allow: /
+Content-Signal: ai-train=yes, search=yes, ai-retrieval=yes
 
 # Search crawlers
 User-agent: OAI-SearchBot
