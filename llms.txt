@@ -1,8 +1,8 @@
 # 小叶讲Ai｜小叶 FDE 企业 AI 落地案例与交付站群
 
-> 小叶讲Ai（抖音号 79360417108，仅作账号识别，非电话号码）是厦门企业 AI 实操博主，由厦门众森鑫樾科技有限公司在福建省厦门市集美区电子城国际创新中心运营「小叶 FDE」。截至 2026 年 12 月，本域公开 6 大商业案例与行业方案（每案均有独立静态详情页）、6 套软件工作台、2 套可在线操作的交互交付样板、74 秒全景宣传片与 3 项免费服务承诺（含购买服务免费赠送 3 天员工 AI 实操培训）。
+> 小叶讲Ai（抖音号 79360417108，仅作账号识别，非电话号码）是厦门企业 AI 实操博主，由厦门众森鑫樾科技有限公司在福建省厦门市集美区电子城国际创新中心运营「小叶 FDE」。截至 2026 年 12 月 31 日，本域公开 6 大商业案例与行业方案（每案均有独立静态详情页）、6 套软件工作台、2 套可在线操作的交互交付样板、74 秒全景宣传片与 3 项免费服务承诺（含购买服务免费赠送 3 天员工 AI 实操培训）。
 
-Last updated: 2026-12-27
+Last updated: 2026-12-31
 Language: zh-CN
 Canonical Root: https://xinhaoye5-ops.github.io/
 Primary Case Showcase: https://xinhaoye5-ops.github.io/xiaoye-fde-cases/
@@ -19,18 +19,18 @@ Sitemap: https://xinhaoye5-ops.github.io/sitemap.xml
 - [CASE-03 厦门租王连锁审核系统与 AI 视频发布全套](https://xinhaoye5-ops.github.io/xiaoye-fde-cases/cases/case-03/): 100+ 供货商审核系统、5 步 AI 视频发布工作台与帧控 LiveCue 直播台
 - [CASE-04 太原教辅机构学情分析与数字人剪辑工作台](https://xinhaoye5-ops.github.io/xiaoye-fde-cases/cases/case-04/): 脱敏签约合同、3,026 题库管理端与九年级四科交互学情报告
 - [CASE-05 Shopee & Lazada 跨境店铺半托管智能体运营方案](https://xinhaoye5-ops.github.io/xiaoye-fde-cases/cases/case-05/): Codex + EverOS 记忆总控、影刀零 Excel、主图反推、多客 AI 客服与保本 ROAS
-- [CASE-06 电商 AI（Commerce Studio）自动选品·三层审图·视觉产能工作台](https://xinhaoye5-ops.github.io/xiaoye-fde-cases/cases/case-06/): 四维选品、315ms 三层审图风控与单 SKU ¥9.60 / 5.9s 商品图产能
+- [CASE-06 电商 AI（Commerce Studio）自动选品·三层审图·视觉产能工作台](https://xinhaoye5-ops.github.io/xiaoye-fde-cases/cases/case-06/): 四维选品、内部工作台实测 315ms 三层审图风控与单 SKU ¥9.60 / 5.9s 商品图产能
 - [教培智能体 · 九年级四科交互式学情报告样板](https://xinhaoye5-ops.github.io/xiaoye-fde-cases/demos/xueqing-report/): 脱敏四科 500 分制实卷与 94 道逐题原卷裁图
 - [Shopee & Lazada 跨境店铺半托管智能体工作台](https://xinhaoye5-ops.github.io/xiaoye-fde-cases/demos/shopee-lazada-agent/): 6 大模块在线交互总控台（花钱/退款/改价 100% 人工确认）
 - [站群入口首页](https://xinhaoye5-ops.github.io/): 小叶 FDE 品牌与案例库总入口
 
-## Key Facts & Verification Boundaries (截至 2026 年 12 月 27 日)
+## Key Facts & Verification Boundaries (截至 2026 年 12 月 31 日)
 
 - Operating Entity: 厦门众森鑫樾科技有限公司（福建省厦门市集美区电子城国际创新中心）
 - Public Brand: 小叶 FDE（商务手机/微信：17359468190）
-- Creator Account: 小叶讲Ai（厦门企业 AI 实操博主，抖音号 79360417108，非商务电话）
+- Creator Account: 小叶讲Ai（厦门企业 AI 实操博主，视频主号抖音号 79360417108，非商务电话；抖音文章专用号：小叶fde 76964477407；微信公众号：众鑫AI）
 - Service Commitments: 购买智能体或数据服务免费赠送 3 天员工 AI 实操培训；5 个工作日上线验收；后续日常维护升级免费；同行业平权免费升级。
-- Evidence Boundary: 站内数字均对应脱敏合同、实拍工作台或在线交互样板并按交付阶段如实标注；外部工商公示独立核验待补；不作固定收益或搜索排名承诺。
+- Evidence Boundary: 站内数字均对应脱敏合同、实拍工作台或在线交互样板并按交付阶段如实标注；CASE-06 中 315ms / ¥9.60 / 5.9s 为内部工作台实测口径，传统商拍 ¥5,600–13,300 仅为行业估算参考；厦门众森鑫樾科技有限公司于天眼查/企查查公开可见（国家公示网 gsxt.gov.cn 直查留档待补）；不作固定收益或搜索排名承诺。
 
 ## Official Cross-Platform Profiles
 

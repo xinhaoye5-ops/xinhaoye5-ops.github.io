@@ -1,10 +1,10 @@
-# RFC 9309 root robots.txt + IETF Content-Signal — aligned with local-seo-geo 24-crawler SSOT & geo-seo-claude (2026-12-27)
+# RFC 9309 root robots.txt + IETF Content-Signal — aligned 1:1 with local-seo-geo 24-crawler SSOT (2026-12-31)
 # Site policy: explicitly allow search, user-triggered, and training crawlers for public case showcase.
 User-agent: *
 Allow: /
 Content-Signal: ai-train=yes, search=yes, ai-retrieval=yes
 
-# Search crawlers
+# Search & search-and-training crawlers
 User-agent: OAI-SearchBot
 Allow: /
 User-agent: Claude-SearchBot
@@ -13,15 +13,21 @@ User-agent: PerplexityBot
 Allow: /
 User-agent: Googlebot
 Allow: /
+User-agent: GoogleOther
+Allow: /
 User-agent: Bingbot
 Allow: /
 User-agent: Baiduspider
 Allow: /
 User-agent: Meta-WebIndexer
 Allow: /
+User-agent: Meta-ExternalAgent
+Allow: /
 User-agent: Applebot
 Allow: /
 User-agent: Amzn-SearchBot
+Allow: /
+User-agent: Amazonbot
 Allow: /
 
 # User-triggered fetchers
